@@ -1,5 +1,7 @@
 # Eyantra_DB-2887
 
+![Self Balancing Bike](assets/DB.png)
+
 ### Theme Introduction:
 In this theme, the team will develop a Self-Balancing Bike, which will deliver various items throughout the cityscape. The delivery order will be decided by the priority of the package, thus posing a challenge in path planning. While development, you will learn the basics of the Control System and LQR controller design. The main challenges faced in this theme will be:
 
@@ -16,10 +18,6 @@ In this theme, the team will develop a Self-Balancing Bike, which will deliver v
 
 ## Arena
 ![Arena](assets/arena.png)
-
-
-## Self Balancing Bike
-![Self Balancing Bike](assets/DB.png)
 
 
 **Concepts used**:  
